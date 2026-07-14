@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Dog Runner 🐕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <img src="logo.jpg" alt="Cozy Dog Runner Logo" class="logo">
+            <div class="score-display">
+                <span>Score: <span id="score">0</span></span>
+                <span>High Score: <span id="highScore">0</span></span>
+            </div>
+        </div>
+        
+        <!-- Name input screen -->
+        <div id="nameScreen" class="name-screen">
+            <h2>What's your dog's name?</h2>
+            <input type="text" id="dogNameInput" placeholder="Enter name..." maxlength="15">
+            <button id="startGameBtn">Start Running! 🐕</button>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="400" style="display: none;"></canvas>
+        
+        <div class="instructions" style="display: none;">
+            <p>Press <strong>SPACEBAR</strong> to jump! Use <strong>← →</strong> to move!</p>
+        </div>
+        
+        <div class="leaderboard">
+            <h2>🏆 Leaderboard</h2>
+            <ul id="leaderboardList">
+                <li>No scores yet!</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
